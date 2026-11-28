@@ -1,0 +1,15 @@
+name: Run host checker
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run script
+        shell: pwsh
+        run: ./check-host.ps1
