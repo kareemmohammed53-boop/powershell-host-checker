@@ -1,5 +1,7 @@
-# PowerShell Host Checker
+## Author
+Kareem Mohammed Abdullah
 
+# PowerShell Host Checker
 A PowerShell script that reads a list of hosts from a file and checks if each one is reachable using ping.
 
 ## How it works
