@@ -6,7 +6,7 @@ function Check-Host($h) {
     }
 }
 
-$hosts = Get-Content hosts.txt
+$hosts = Get-Content hosts1.txt
 foreach ($x in $hosts) {
     Check-Host $x
 }
